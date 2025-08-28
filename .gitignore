@@ -1,0 +1,9 @@
+# Power BI temporary files
+*.tmp
+
+# Excel temporary files
+~$*.xls*
+
+# System files
+.DS_Store
+Thumbs.db
