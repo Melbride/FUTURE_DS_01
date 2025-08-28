@@ -14,6 +14,10 @@ Interactive Power BI dashboard analyzing e-commerce sales data to identify:
 - `Superstore Sales Overview.pbix` - Main Power BI dashboard file
 - `superstore.xls` - Source dataset (Superstore sales data)
 - `Business_Insights_Report.md` - Executive summary with business recommendations
+- `data.csv` - Ship date and average order value data
+- `data2.csv` - Profit, total sales, and region analysis data
+- `Total Sales, Profit Margin % and Order Count by Product Name.csv` - Product performance metrics
+- `Total Sales, Total Profit and Profit Margin % by Sub-Category.csv` - Category analysis data
 
 ## 🎯 Key Insights
 Detailed business insights and strategic recommendations are available in the `Business_Insights_Report.md` file, including:
